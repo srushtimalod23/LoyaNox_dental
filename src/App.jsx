@@ -19,7 +19,7 @@ import TeethWhitening from "./pages/TeethWhitening";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollManager />
 
       {/* Navbar */}
